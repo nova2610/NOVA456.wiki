@@ -28,6 +28,7 @@ System.out.println("7 days later: " + cal.getTime());
 
 #CREATING GOOGLE SPREADSHEET AS YOUR WEBSITE DATABASE
 https://medium.com/@jaejohns/how-to-use-google-sheets-as-your-website-database-b0f2f13d0396 //*ARTICLE*//
+https://blog.usejournal.com/how-to-use-google-sheets-as-a-cms-or-a-database-f9d8e736fdce     //*ARTICLE*//
 
 
 
